@@ -1,0 +1,2 @@
+id,parent,notused,detail
+6,0,0,SCAN orders USING COVERING INDEX idx_orders_seller_ts

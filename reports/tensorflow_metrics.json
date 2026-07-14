@@ -1,0 +1,6 @@
+{
+  "available": true,
+  "roc_auc": 0.7551853268164868,
+  "pr_auc": 0.6922925684034399,
+  "input_features": 27
+}

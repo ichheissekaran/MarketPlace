@@ -1,0 +1,5 @@
+event_type,events,avg_hours_from_prior
+delivered,20000,26.11654977611974
+packed,20000,16.839079513067006
+seller_confirmed,20000,1.2970284947583453
+shipped,20000,8.979126924481989
